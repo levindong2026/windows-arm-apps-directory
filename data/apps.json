@@ -1889,14 +1889,14 @@
       "icon": "https://tryklakk.com/assets/images/app-logo.png",
       "slug": "klakk",
       "publisher": "Levin",
-      "description": "Klakk adds keyboard sound playback to Windows 10 and 11. The 1.4.4 universal installer installs the native ARM64 application and runtime on Windows on Arm. It includes 14 sound packs, volume controls and output-device selection. The three-day trial begins at first launch; a Windows license costs US$6.99 once, plus applicable tax, covers up to three Windows devices, and is separate from the Mac and App Store licenses. The installer is unsigned. Keyboard events and key codes are processed locally for playback; usage, settings and licensing can involve network communication. Sound playback does not reduce physical keyboard noise.",
+      "description": "Klakk adds keyboard sound playback to Windows 10 and 11. The 1.4.5 universal installer installs the native ARM64 application and runtime on Windows on Arm. It includes 14 sound packs, volume controls and output-device selection. The three-day trial begins at first launch; a Windows license costs US$6.99 once, plus applicable tax, covers up to three Windows devices, and is separate from the Mac and App Store licenses. The installer is unsigned. Keyboard events and key codes are processed locally for playback; usage, settings and licensing can involve network communication. Sound playback does not reduce physical keyboard noise.",
       "highlights": [
         "Native ARM64 application and runtime for Windows 10/11",
         "14 sound packs with volume and output-device controls",
         "Three-day trial from first launch; US$6.99 Windows license plus applicable tax",
         "Unsigned installer; separate Windows, Mac and App Store licenses"
       ],
-      "lastUpdated": "2026-11-17",
+      "lastUpdated": "2026-12-26",
       "price": 6.99,
       "priceCurrency": "USD"
     }
